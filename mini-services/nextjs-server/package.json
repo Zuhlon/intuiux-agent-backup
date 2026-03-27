@@ -1,0 +1,7 @@
+{
+  "name": "nextjs-server",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "bun --hot run start.js"
+  }
+}
